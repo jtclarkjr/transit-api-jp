@@ -1,5 +1,5 @@
 # Use the official Golang image as the build stage
-ARG GO_VERSION=1.26.4
+ARG GO_VERSION=1.27.5
 FROM golang:${GO_VERSION}-bookworm AS builder
 
 # Set the working directory
